@@ -23,7 +23,7 @@ plugins {
 }
 
 group = "com.visorcraft"
-version = "0.72.0"
+version = "0.72.2"
 
 repositories {
     mavenCentral()
